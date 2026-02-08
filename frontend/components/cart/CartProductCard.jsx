@@ -13,7 +13,7 @@ const CartProductCard = ({product , toast}) => {
    
       async function updateProduct(prodId){
           try{
-          let res = await fetch("http://127.0.0.1:3001/update_quantity" , {
+          let res = await fetch("http://backend:3001/update_quantity" , {
               method : "PATCH" ,   headers: {
         "Content-Type": "application/json",
       },  body : JSON.stringify({
@@ -44,7 +44,7 @@ const CartProductCard = ({product , toast}) => {
   }
    async function deleteProduct(prod){
      try{
-       let res = await fetch(`http://127.0.0.1:3001/delete_product/${prod.productId}` , {
+       let res = await fetch(`http://backend:3001/delete_product/${prod.productId}` , {
         method : "DELETE" , headers : {
             "userid" : localStorage.getItem("userId")
         }

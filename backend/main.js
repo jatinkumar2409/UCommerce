@@ -6,7 +6,9 @@ import deleteCartProducts from "./routes/deletecartproducts.js"
 import cors from "cors";
 import updateQuantityRouter from "./routes/updatequantity.js";
 const app = express()
-const port = 3001
+const PORT = process.env.PORT || 3001;
+
+
 connectToDb();
 app.use(express.json());
 app.use(cors());
@@ -19,7 +21,6 @@ app.get('/', (req, res) => {
     message : "Hello World"
   })
 })
-
-app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`)
-})
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on ${PORT}`);
+});

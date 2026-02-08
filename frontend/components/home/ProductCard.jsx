@@ -8,7 +8,7 @@ const ProductCard = ({product , toast}) => {
     const [count, setCount] = useState(1)
     async function addToCart(prod){
         try{
-        let res = await fetch("http://127.0.0.1:3001/add_product" , {
+        let res = await fetch("http://backend:3001/add_product" , {
             method : "POST" , headers: {
         "Content-Type": "application/json",
     },  body : JSON.stringify({

@@ -20,7 +20,7 @@ const CartScreen = () => {
   }
   async function clearCart(){
      try{
-      let res = await fetch("http://127.0.0.1:3001/clear_cart" , {
+      let res = await fetch("http://backend:3001/clear_cart" , {
         method : "DELETE" , headers:{
           userid : localStorage.getItem("userId")
         }
